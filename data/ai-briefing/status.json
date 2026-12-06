@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "attemptedAt": "2026-12-06T05:26:36.056Z",
+  "successfulSources": 7,
+  "totalSources": 7,
+  "sources": [
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "status": "ok",
+      "recentItems": 45,
+      "rejected": 0
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "ok",
+      "recentItems": 25,
+      "rejected": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "recentItems": 17,
+      "rejected": 0
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "recentItems": 11,
+      "rejected": 0
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/",
+      "status": "ok",
+      "recentItems": 2,
+      "rejected": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "ok",
+      "recentItems": 9,
+      "rejected": 0
+    },
+    {
+      "id": "ms-research",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "ok",
+      "recentItems": 1,
+      "rejected": 0
+    }
+  ]
+}

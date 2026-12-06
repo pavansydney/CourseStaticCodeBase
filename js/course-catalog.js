@@ -548,60 +548,60 @@ Object.assign(courseData, {
   "systemDesignFoundations": [
     {
       "number": "System Design · Module 1",
-      "title": "System Design Foundations and Requirement Framing",
-      "description": "Learn how to frame requirements, estimate scale, and choose architecture boundaries before drawing boxes.",
-      "duration": "110 min",
-      "lessons": "8 lessons",
+      "title": "Reliable, Scalable, Maintainable Systems",
+      "description": "DDIA chapter 1: define workloads, reason about faults, and measure latency before choosing architecture.",
+      "duration": "45 min",
+      "lessons": "6 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignFoundations",
         "index": 0
       }
     },
     {
       "number": "System Design · Module 2",
-      "title": "Core Building Blocks: API, Storage, Cache, Queue, and CDN",
-      "description": "Understand what each platform building block solves, where it breaks, and how to combine them safely.",
-      "duration": "125 min",
+      "title": "Data Models, Indexes, and Storage Engines",
+      "description": "DDIA chapters 2-3: choose relational, document, or graph models and explain B-tree, LSM, and analytical storage trade-offs.",
+      "duration": "60 min",
       "lessons": "8 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignFoundations",
         "index": 1
       }
     },
     {
       "number": "System Design · Module 3",
-      "title": "Scalability and Reliability Patterns",
-      "description": "Scale systems safely with partitioning, replication, backpressure, observability, and graceful degradation.",
-      "duration": "130 min",
+      "title": "Schema Evolution and Replication",
+      "description": "DDIA chapters 4-5: evolve data safely, trace replication lag, and compare single-leader, multi-leader, and leaderless systems.",
+      "duration": "60 min",
       "lessons": "8 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignFoundations",
         "index": 2
       }
     },
     {
       "number": "System Design · Module 4",
-      "title": "Design Documents, Reviews, and Production Rollout",
-      "description": "Turn architecture ideas into execution-ready artifacts with risk controls and deployment strategy.",
-      "duration": "100 min",
-      "lessons": "7 lessons",
+      "title": "Partitioning, Transactions, and Invariants",
+      "description": "DDIA chapters 6-7: route data, handle hot keys, and choose isolation that actually protects application rules.",
+      "duration": "60 min",
+      "lessons": "8 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignFoundations",
         "index": 3
       }
@@ -610,60 +610,60 @@ Object.assign(courseData, {
   "systemDesignAdvanced": [
     {
       "number": "System Design · Module 5",
-      "title": "Case Study: URL Shortener at Scale",
-      "description": "Design a production-grade short-link platform with analytics, abuse controls, and low-latency redirects.",
-      "duration": "115 min",
+      "title": "Partial Failure, Consistency, and Consensus",
+      "description": "DDIA chapters 8-9: reason about timeouts, clocks, fencing, linearizability, ordering, and distributed agreement.",
+      "duration": "60 min",
       "lessons": "8 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignAdvanced",
         "index": 0
       }
     },
     {
       "number": "System Design · Module 6",
-      "title": "Case Study: Chat and Notification System",
-      "description": "Design real-time messaging with ordering guarantees, offline delivery, and push fan-out at scale.",
-      "duration": "125 min",
-      "lessons": "8 lessons",
+      "title": "Batch Processing and Derived Data",
+      "description": "DDIA chapter 10: build repeatable computations over bounded input, choose joins, and recover from failed workers.",
+      "duration": "45 min",
+      "lessons": "6 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignAdvanced",
         "index": 1
       }
     },
     {
       "number": "System Design · Module 7",
-      "title": "Case Study: Social Feed and Ranking System",
-      "description": "Design scalable feed generation with ranking, caching, fan-out strategy, and consistency management.",
-      "duration": "125 min",
-      "lessons": "8 lessons",
+      "title": "Streams, Change Capture, and Event-Time State",
+      "description": "DDIA chapter 11: use logs, CDC, replay, windows, and idempotent processing without overclaiming exactly-once effects.",
+      "duration": "45 min",
+      "lessons": "6 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignAdvanced",
         "index": 2
       }
     },
     {
       "number": "System Design · Module 8",
-      "title": "Case Study: Video Streaming Platform",
-      "description": "Design upload, transcoding, storage, DRM, CDN delivery, and QoE analytics for global streaming.",
-      "duration": "135 min",
-      "lessons": "8 lessons",
+      "title": "Integrated Systems and End-to-End Correctness",
+      "description": "DDIA chapter 12: combine authoritative records, derived views, replay, reconciliation, and privacy in original design capstones.",
+      "duration": "45 min",
+      "lessons": "6 lessons",
       "isNew": true,
       "isLocked": false,
       "hasCode": false,
       "lazyContent": {
-        "file": "dsa-system-design.js",
+        "file": "system-design.js",
         "collection": "systemDesignAdvanced",
         "index": 3
       }

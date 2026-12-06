@@ -3,7 +3,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
-const files = ['ml-content', 'ai-courses', 'dsa-system-design', 'os-networking', 'programming-languages'];
+const files = ['ml-content', 'ai-courses', 'dsa-system-design', 'system-design', 'os-networking', 'programming-languages'];
 const catalog = {};
 for (const file of files) {
     const source = fs.readFileSync(path.join(root, 'js', file + '.js'), 'utf8');

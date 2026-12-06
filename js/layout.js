@@ -38,6 +38,7 @@
                                     Resources <i class="fas fa-chevron-down" aria-hidden="true"></i>
                                 </button>
                                 <ul class="nav-dropdown-menu" id="resourceMenu" hidden>
+                                    <li><a href="ai-briefing.html" data-nav="ai-briefing">Daily AI briefing</a></li>
                                     <li><a href="find-your-path.html" data-nav="find-your-path">Find your path</a></li>
                                     <li><a href="prerequisites.html" data-nav="prerequisites">Prerequisites</a></li>
                                     <li><a href="hiring-procedures.html" data-nav="hiring-procedures">Interview playbooks</a></li>
@@ -80,6 +81,7 @@
                                 <li><a href="courses.html">Learning tracks</a></li>
                                 <li><a href="certifications.html">Cloud certifications</a></li>
                                 <li><a href="prerequisites.html">Prerequisites</a></li>
+                                <li><a href="ai-briefing.html">Daily AI briefing</a></li>
                                 <li><a href="https://developers.google.com/machine-learning/crash-course" ${external}>Google ML Crash Course</a></li>
                             </ul>
                         </div>

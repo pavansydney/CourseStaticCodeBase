@@ -37,12 +37,23 @@
         <!-- Course track selector -->
         <section class="course-tracks page-section">
             <div class="container">
-                <p class="section-eyebrow">YOUR NEXT CHAPTER</p>
-                <h1 class="section-title">Make curiosity a skill.</h1>
-                <p class="section-subtitle">Build AI skills and prepare for early-career interviews through worked examples, concrete practice tasks, and explanations you can give in your own words. No sign-up required.</p>
-                <p>Progress saves in this browser on this device when storage is available. It does not sync across devices; clearing site data removes it. <a href="about.html#privacy">Storage and privacy details</a>. <a href="about.html#content-standards">Content review status</a>.</p>
+                <div class="course-browse-heading">
+                    <div>
+                        <h1 class="section-title">Courses</h1>
+                        <p class="section-subtitle">Choose a course, explore its modules, and start learning.</p>
+                    </div>
+                    <div class="course-search">
+                        <label for="moduleSearch">Find a module across all tracks</label>
+                        <div class="course-search-input"><i class="fas fa-search" aria-hidden="true"></i><input type="search" id="moduleSearch" placeholder="Try Python, regression, or networks" autocomplete="off" aria-controls="courseSearchResults" aria-describedby="courseSearchStatus"></div>
+                        <p id="courseSearchStatus" class="search-status" role="status"></p>
+                        <div id="courseSearchResults" class="course-search-results" hidden></div>
+                    </div>
+                </div>
+                <p class="course-browse-note">Free to study, no sign-up. Progress saves in this browser; clearing site data removes it. <a href="about.html#privacy">Storage details</a> &middot; <a href="about.html#content-standards">Content review status</a></p>
                 <noscript><p>The student sequence below is readable without JavaScript. Individual lessons, module search, quizzes, and progress tools require JavaScript. For static reference material, read the <a href="prerequisites.html">prerequisites</a> or <a href="https://developers.google.com/machine-learning/crash-course">Google Machine Learning Crash Course</a>.</p></noscript>
 
+                <details class="course-guidance" open>
+                    <summary>New here? See a suggested learning path</summary>
                 <section class="student-route" aria-labelledby="student-route-title">
                     <h2 id="student-route-title">Starting from zero? Follow this sequence.</h2>
                     <p>You do not need a cloud certification to begin. Work at your own pace; advance when you can complete the task without copying, not when a timer runs out.</p>
@@ -55,67 +66,19 @@
                     </ol>
                     <p>For each study session: understand one concept, trace the worked example, attempt the practice task, check the solution, then explain your reasoning. Completion records are self-reported; no course guarantees an interview result or job offer.</p>
                 </section>
-
-                <div class="course-search">
-                    <label for="moduleSearch">Find a module across all tracks</label>
-                    <div class="course-search-input"><i class="fas fa-search" aria-hidden="true"></i><input type="search" id="moduleSearch" placeholder="Try Python, regression, or networks" autocomplete="off" aria-controls="courseSearchResults" aria-describedby="courseSearchStatus"></div>
-                    <p id="courseSearchStatus" class="search-status" role="status"></p>
-                    <div id="courseSearchResults" class="course-search-results" hidden></div>
-                </div>
-
-                <div class="course-tracks-grid">
-                    <button type="button" class="track-card" data-track="courses" onclick="showTrack('courses')">
-                        <span class="track-card-icon"><i class="fas fa-brain"></i></span>
-                        <span class="track-card-title">Machine Learning</span>
-                        <p>ML models, data, advanced ML, and real-world machine learning.</p>
-                        <span class="track-level track-level-beginner">Beginner friendly</span>
-                    </button>
-                    <button type="button" class="track-card" data-track="track-ai-eng" onclick="showTrack('track-ai-eng')">
-                        <span class="track-card-icon"><i class="fas fa-robot"></i></span>
-                        <span class="track-card-title">AI Engineering</span>
-                        <p>Deep learning to production AI agents and agent frameworks.</p>
-                        <span class="track-level track-level-intermediate">Intermediate</span>
-                    </button>
-                    <button type="button" class="track-card" data-track="track-dsa-sd" onclick="showTrack('track-dsa-sd')">
-                        <span class="track-card-icon"><i class="fas fa-code-branch"></i></span>
-                        <span class="track-card-title">DSA &amp; System Design</span>
-                        <p>Problem-solving patterns plus scalable system design and interviews.</p>
-                        <span class="track-level track-level-beginner">All levels</span>
-                    </button>
-                    <button type="button" class="track-card" data-track="track-os-net" onclick="showTrack('track-os-net')">
-                        <span class="track-card-icon"><i class="fas fa-network-wired"></i></span>
-                        <span class="track-card-title">OS &amp; Networking</span>
-                        <p>How computers run programs and communicate across networks.</p>
-                        <span class="track-level track-level-beginner">Beginner friendly</span>
-                    </button>
-                    <button type="button" class="track-card" data-track="track-programming-languages" onclick="showTrack('track-programming-languages')">
-                        <span class="track-card-icon"><i class="fas fa-laptop-code"></i></span>
-                        <span class="track-card-title">Programming Languages</span>
-                        <p>Learn Java, Python, C#, and C++ through language-specific foundations and project-ready practice.</p>
-                        <span class="track-level track-level-beginner">Language-wise certificates</span>
-                    </button>
-                </div>
-
-                <div class="course-start-here">
-                    <span class="start-here-label"><i class="fas fa-wand-magic-sparkles"></i> New here? Start based on your background:</span>
-                    <div class="start-here-chips">
-                        <button type="button" class="start-here-chip" onclick="showTrack('track-programming-languages')">New to Tech / Non-IT</button>
-                        <button type="button" class="start-here-chip" onclick="showTrack('track-dsa-sd')">College Grad / Fresher</button>
-                        <button type="button" class="start-here-chip" onclick="showTrack('track-ai-eng')">Working IT / Upskilling</button>
-                    </div>
-                </div>
+                </details>
             </div>
         </section>
 
         <!-- Sticky in-page track switcher -->
         <div class="track-switcher">
             <div class="container track-switcher-inner">
-                <span class="track-switcher-label">Tracks:</span>
-                <button type="button" class="track-switch-link" data-track="courses" onclick="showTrack('courses')">ML</button>
-                <button type="button" class="track-switch-link" data-track="track-ai-eng" onclick="showTrack('track-ai-eng')">AI Engineering</button>
-                <button type="button" class="track-switch-link" data-track="track-dsa-sd" onclick="showTrack('track-dsa-sd')">DSA &amp; System Design</button>
-                <button type="button" class="track-switch-link" data-track="track-os-net" onclick="showTrack('track-os-net')">OS &amp; Networking</button>
-                <button type="button" class="track-switch-link" data-track="track-programming-languages" onclick="showTrack('track-programming-languages')">Programming</button>
+                <span class="track-switcher-label">Choose a course:</span>
+                <button type="button" class="track-card track-switch-link" data-track="courses" onclick="showTrack('courses')">Machine Learning</button>
+                <button type="button" class="track-card track-switch-link" data-track="track-ai-eng" onclick="showTrack('track-ai-eng')">AI Engineering</button>
+                <button type="button" class="track-card track-switch-link" data-track="track-dsa-sd" onclick="showTrack('track-dsa-sd')">DSA &amp; System Design</button>
+                <button type="button" class="track-card track-switch-link" data-track="track-os-net" onclick="showTrack('track-os-net')">OS &amp; Networking</button>
+                <button type="button" class="track-card track-switch-link" data-track="track-programming-languages" onclick="showTrack('track-programming-languages')">Programming</button>
             </div>
         </div>
 
@@ -240,14 +203,14 @@
         <!-- DSA and System Design Mastery -->
         <section id="track-dsa-sd" class="courses-section">
             <div class="container">
-                <h2 class="section-title">DSA &amp; System Design Mastery</h2>
-                <p class="section-subtitle">A beginner-friendly, interview-focused roadmap for college grads, non-IT learners, and working engineers &mdash; start from first principles and grow into production-level problem solving.</p>
+                <h2 class="section-title">DSA &amp; System Design</h2>
+                <p class="section-subtitle">Practise coding patterns and learn how to design data-intensive systems.</p>
 
                 <div class="section-tabs">
                     <button class="section-tab active" data-target="panel-dsa-foundations">DSA Foundations</button>
                     <button class="section-tab" data-target="panel-dsa-interview">DSA Patterns & Interview</button>
                     <button class="section-tab" data-target="panel-sd-foundations">System Design Foundations</button>
-                    <button class="section-tab" data-target="panel-sd-advanced">System Design Case Studies</button>
+                    <button class="section-tab" data-target="panel-sd-advanced">Distributed Systems &amp; Dataflows</button>
                 </div>
 
                 <div class="category-section tab-panel active" id="panel-dsa-foundations">
@@ -269,18 +232,22 @@
                 <div class="category-section tab-panel" id="panel-sd-foundations">
                     <div class="category-header">
                         <h3 class="category-title"><span class="category-icon"><i class="fas fa-sitemap"></i></span> System Design Foundations</h3>
-                        <p class="category-description">Build strong fundamentals in APIs, databases, caching, queues, scaling, and reliability.</p>
+                        <p class="category-description">Start with modules 1&ndash;4: reliability, data models, storage, replication, partitioning, and transactions (DDIA chapters 1&ndash;7).</p>
                     </div>
                     <div class="modules-grid" id="system-design-foundations-grid"></div>
                 </div>
 
                 <div class="category-section tab-panel" id="panel-sd-advanced">
                     <div class="category-header">
-                        <h3 class="category-title"><span class="category-icon"><i class="fas fa-diagram-project"></i></span> System Design Case Studies</h3>
-                        <p class="category-description">Design real systems end-to-end: URL shortener, chat, feed, and video streaming at scale.</p>
+                        <h3 class="category-title"><span class="category-icon"><i class="fas fa-diagram-project"></i></span> Distributed Systems &amp; Dataflows</h3>
+                        <p class="category-description">Continue with modules 5&ndash;8: failures, consensus, batch processing, streams, and original design capstones (DDIA chapters 8&ndash;12).</p>
                     </div>
                     <div class="modules-grid" id="system-design-advanced-grid"></div>
                 </div>
+                <details class="course-reference">
+                    <summary>System Design source and study notes</summary>
+                    <p>System Design follows Martin Kleppmann&rsquo;s <cite>Designing Data-Intensive Applications</cite>, O&rsquo;Reilly, first edition (2017). The 56 original lessons include printed-page references, worked examples, failure scenarios, and practice solutions. Read the book alongside the course; its text and artwork are not republished here. These exercises are not verified production blueprints. Existing self-reported completion marks are retained; revisit the redesigned lessons before treating an old mark as current readiness.</p>
+                </details>
             </div>
         </section>
 

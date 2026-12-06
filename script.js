@@ -456,12 +456,15 @@ function renderCertificateSection(panelId) {
     const sectionContainer = summary.kind === 'readiness' || isCoursePanelCredential(panelId)
         ? panel
         : (panel.querySelector('.container') || panel);
+    const courseDisclosure = document.body.dataset.page === 'courses';
 
     let section = sectionContainer.querySelector(':scope > .cert-issue-section');
     if (!section) {
-        section = document.createElement('div');
+        section = document.createElement(courseDisclosure ? 'details' : 'div');
         section.className = 'cert-issue-section';
-        if (summary.kind === 'readiness' || isCoursePanelCredential(panelId)) {
+        if (courseDisclosure) {
+            sectionContainer.appendChild(section);
+        } else if (summary.kind === 'readiness' || isCoursePanelCredential(panelId)) {
             panel.appendChild(section);
         } else {
             const tabs = sectionContainer.querySelector('.section-tabs');
@@ -476,6 +479,7 @@ function renderCertificateSection(panelId) {
     }
 
     const issued = getIssuedCertificate(panelId);
+    if (courseDisclosure && (issued || summary.eligible)) section.open = true;
     const moduleState = summary.totalModules
         ? summary.completedModules + '/' + summary.totalModules + ' modules completed'
         : 'No modules found';
@@ -563,6 +567,7 @@ function renderCertificateSection(panelId) {
         </div>` : '';
 
     section.innerHTML = `
+        ${courseDisclosure ? '<summary>Progress and completion record: ' + escapeHtml(moduleState) + '</summary><div class="course-certificate-body">' : ''}
         <div class="cert-issue-head">
             <div>
                 <h3 class="cert-issue-title"><i class="fas fa-award"></i> ${artifactHeading}</h3>
@@ -581,6 +586,7 @@ function renderCertificateSection(panelId) {
         ${claimFormHtml}
         ${issuedHtml}
         ${storageNoteHtml}
+        ${courseDisclosure ? '</div>' : ''}
     `;
 
     const button = section.querySelector('.cert-issue-btn');

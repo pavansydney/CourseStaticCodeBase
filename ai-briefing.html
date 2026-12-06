@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily AI Briefing | Cloudvana</title>
+    <meta name="description" content="A daily AI headline briefing with research papers, official announcements, and developer posts. Explore dated source links and recent editions.">
+    <meta name="theme-color" content="#087e8b">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://cloudvana.vercel.app/ai-briefing.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Daily AI Briefing | Cloudvana">
+    <meta property="og:description" content="Research, releases, and developer reading in one concise daily edition, with original source links.">
+    <meta property="og:url" content="https://cloudvana.vercel.app/ai-briefing.html">
+    <meta property="og:image" content="https://cloudvana.vercel.app/assets/cloudvana-social.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cloudvana: free programming and AI learning with worked examples, projects, and interview preparation.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Daily AI Briefing | Cloudvana">
+    <meta name="twitter:description" content="Explore recent AI headlines, research papers, and engineering posts with source attribution.">
+    <meta name="twitter:image" content="https://cloudvana.vercel.app/assets/cloudvana-social.png">
+    <meta name="twitter:image:alt" content="Cloudvana: learn, build, explain. Programming and AI practice for students.">
+    <link rel="icon" type="image/jpeg" href="assets/Cloudvana%20logo.jpg">
+    <script src="js/theme.js"></script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha384-t1nt8BQoYMLFN5p42tRAtuAAFQaCQODekUVeKKZrEnEyp4H2R0RHFz0KWpmj7i8g" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/ai-briefing.css">
+</head>
+<body data-page="ai-briefing">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="site-nav"></div>
+    <noscript><nav class="noscript-banner" aria-label="Site navigation"><a href="index.html">Home</a> &middot; <a href="courses.html">Courses</a>. The source directory below is available without JavaScript; collected editions need JavaScript.</nav></noscript>
+    <main id="main-content" tabindex="-1">
+        <section class="briefing-page">
+            <div class="container">
+                <header class="briefing-intro">
+                    <p class="section-eyebrow">STAY CURIOUS</p>
+                    <h1 class="section-title">Your daily AI briefing.</h1>
+                    <p class="section-subtitle">A short reading list for research, releases, and the people building with AI.</p>
+                    <p class="briefing-note">A headline digest, not AI-written article summaries. Publication dates stay visible; a new edition can include items from the previous seven days.</p>
+                </header>
+                <div class="briefing-toolbar">
+                    <div>
+                        <label for="briefingEdition">Daily edition (UTC)</label>
+                        <select id="briefingEdition" disabled><option>Loading editions...</option></select>
+                    </div>
+                    <a href="#briefing-sources">Explore all sources</a>
+                </div>
+                <p id="briefingStatus" class="briefing-status" role="status">Loading the latest edition...</p>
+                <div id="briefingWarning" class="briefing-warning" role="status" hidden></div>
+                <div id="briefingError" class="briefing-warning" role="alert" hidden>
+                    <p id="briefingErrorText"></p>
+                    <button id="briefingRetry" class="btn btn-secondary btn-sm" type="button">Retry briefing</button>
+                </div>
+                <div id="briefingContent" hidden>
+                    <div class="briefing-filters" role="group" aria-label="Filter briefing headlines">
+                        <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">All updates</button>
+                        <button type="button" class="filter-btn" data-category="research" aria-pressed="false">Research</button>
+                        <button type="button" class="filter-btn" data-category="releases" aria-pressed="false">Releases</button>
+                        <button type="button" class="filter-btn" data-category="developer" aria-pressed="false">Developer reading</button>
+                    </div>
+                    <p id="briefingCount" class="briefing-note" role="status"></p>
+                    <div id="briefingHeadlines"></div>
+                    <details class="briefing-coverage">
+                        <summary>Collection coverage and source health</summary>
+                        <ul id="briefingCoverage"></ul>
+                    </details>
+                </div>
+                <section id="briefing-sources" class="briefing-directory" aria-labelledby="briefingSourcesTitle">
+                    <h2 id="briefingSourcesTitle">Go straight to the source.</h2>
+                    <p>Seven feed/API sources contribute automatically. The other links are reading and comparison destinations, not scraped or included in automated coverage.</p>
+                    <div class="briefing-source-grid">
+                        <section aria-labelledby="dailySourcesTitle">
+                            <h3 id="dailySourcesTitle">News and daily reading</h3>
+                            <ul>
+                                <li><a href="https://huggingface.co/papers">Hugging Face Daily Papers</a> <span>API</span></li>
+                                <li><a href="https://www.deeplearning.ai/the-batch/">The Batch, DeepLearning.AI</a> <span>Direct link; weekly newsletter</span></li>
+                                <li><a href="https://www.latent.space/">Latent Space</a> <span>Direct link</span></li>
+                                <li><a href="https://simonwillison.net/">Simon Willison's Blog</a> <span>Feed; AI-keyword headlines</span></li>
+                                <li><a href="https://arxiv.org/list/cs.AI/recent">arXiv Artificial Intelligence</a> <span>API; research is not necessarily peer-reviewed</span></li>
+                                <li><a href="https://github.com/trending">GitHub Trending</a> <span>Direct link; not an AI-only ranking</span></li>
+                            </ul>
+                        </section>
+                        <section aria-labelledby="officialSourcesTitle">
+                            <h3 id="officialSourcesTitle">Official research and engineering</h3>
+                            <ul>
+                                <li><a href="https://techcommunity.microsoft.com/category/azure-ai-foundry/blog/azure-ai-foundry-blog">Microsoft Foundry Blog</a> <span>Direct link</span></li>
+                                <li><a href="https://www.microsoft.com/en-us/research/blog/">Microsoft Research</a> <span>Feed; AI-keyword headlines</span></li>
+                                <li><a href="https://openai.com/news/">OpenAI News</a> <span>Feed; publisher announcements</span></li>
+                                <li><a href="https://www.anthropic.com/engineering">Anthropic Engineering</a> <span>Direct link</span></li>
+                                <li><a href="https://deepmind.google/discover/blog/">Google DeepMind</a> <span>Direct link</span></li>
+                                <li><a href="https://ai.meta.com/blog/">Meta AI</a> <span>Direct link</span></li>
+                                <li><a href="https://developer.nvidia.com/blog/">NVIDIA Technical Blog</a> <span>Feed; AI-keyword headlines</span></li>
+                                <li><a href="https://huggingface.co/blog">Hugging Face Blog</a> <span>Feed</span></li>
+                                <li><a href="https://blog.langchain.com/">LangChain Blog</a> <span>Direct link</span></li>
+                            </ul>
+                        </section>
+                        <section aria-labelledby="comparisonSourcesTitle">
+                            <h3 id="comparisonSourcesTitle">Model discovery and comparisons</h3>
+                            <ul>
+                                <li><a href="https://artificialanalysis.ai/">Artificial Analysis</a> <span>Direct link</span></li>
+                                <li><a href="https://lmarena.ai/">LM Arena</a> <span>Direct link</span></li>
+                                <li><a href="https://huggingface.co/models">Hugging Face Models</a> <span>Direct link; model directory</span></li>
+                            </ul>
+                            <p>Compare methodology, model version, cost, and test date. Popularity and preference scores do not establish a universal best model.</p>
+                        </section>
+                    </div>
+                </section>
+                <details class="briefing-method">
+                    <summary>How this briefing is selected</summary>
+                    <p>Each daily collection reads seven public feeds/APIs, accepts dated items from the last seven days, and selects up to four recent headlines per source in round-robin order. The first five are reading highlights, not an editorial ranking. Duplicate URLs, paper IDs, and matching titles are merged; publisher coverage is not comprehensive.</p>
+                    <p>The reading lenses are Cloudvana's general guidance, not claims about an article's findings. We do not republish article bodies, abstracts, images, or benchmark tables. Read the linked original for its conclusions and licensing. Official announcements are publisher claims, not independent validation.</p>
+                    <p>Collection is scheduled daily for approximately 07:07 India time (01:37 UTC), once the website owner publishes and enables the workflow. Scheduling and deployment can be delayed. We show stale data after 36 hours, partial coverage when a feed fails, and preserve previous editions if every source fails. The archive retains up to 30 collected daily editions; repeated headlines across days are expected.</p>
+                    <p>Thank you to arXiv for use of its open access interoperability. Cloudvana is independent of all linked publishers and is not endorsed by them. No paid AI service or visitor-triggered scraping is used.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+    <div id="site-footer"></div>
+    <script src="js/layout.js" defer></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/ai-briefing.js" defer></script>
+</body>
+</html>

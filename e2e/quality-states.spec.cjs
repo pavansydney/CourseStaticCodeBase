@@ -172,8 +172,95 @@ test('every published module renders all lessons without errors', async ({ page 
     expect(errors).toEqual([]);
 });
 
+test('course browsing puts modules ahead of optional guidance and completion records', async ({ page }) => {
+    await page.goto('/courses.html?track=track-dsa-sd&panel=panel-sd-foundations');
+    await expect(page.locator('.track-card, .track-switch-link')).toHaveCount(5);
+    const guidance = page.locator('.course-guidance');
+    expect(await guidance.evaluate(element => element.open)).toBe(false);
+    const track = page.locator('#track-dsa-sd');
+    const record = track.locator('.cert-issue-section');
+    expect(await record.evaluate(element => element.open)).toBe(false);
+    await expect(record.locator('.cert-issue-btn')).toBeHidden();
+    const module = page.locator('#system-design-foundations-grid .module-card').first();
+    for (const width of [320, 390, 1440]) {
+        await page.setViewportSize({ width, height: 960 });
+        await page.reload();
+        const bounds = await module.boundingBox();
+        expect(bounds.y, 'First module starts within the initial viewport at ' + width + 'px').toBeLessThan(960);
+        expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
+        const selected = track.locator('[role="tab"][aria-selected="true"]');
+        const tabBounds = await selected.boundingBox();
+        const barBounds = await track.locator('.section-tabs').boundingBox();
+        expect(tabBounds.x).toBeGreaterThanOrEqual(barBounds.x - 1);
+        expect(tabBounds.x + tabBounds.width).toBeLessThanOrEqual(barBounds.x + barBounds.width + 1);
+    }
+    expect(await record.evaluate(element => !!(document.querySelector('#system-design-foundations-grid').compareDocumentPosition(element) & Node.DOCUMENT_POSITION_FOLLOWING))).toBe(true);
+    await record.locator('summary').click();
+    await expect(record.locator('.cert-issue-btn')).toBeVisible();
+    await expect(record.locator('.cert-issue-btn')).toBeDisabled();
+    await track.locator('.course-reference > summary').click();
+    await expect(track.locator('.course-reference p')).toContainText('first edition (2017)');
+    await guidance.locator('summary').click();
+    await expect(page.locator('#student-route-title')).toBeVisible();
+});
+
+test('book-grounded system design loads independently and preserves progress through search', async ({ page }) => {
+    const errors = [];
+    const bundles = [];
+    page.on('pageerror', error => errors.push(error.message));
+    page.on('request', request => {
+        if (/\/js\/(?:system-design|dsa-system-design)\.js$/.test(request.url())) bundles.push(request.url());
+    });
+    await page.addInitScript(() => {
+        if (!localStorage.getItem('cloudvana-read')) {
+            localStorage.setItem('cloudvana-read', JSON.stringify({
+                'system-design-foundations-grid#System Design · Module 1': 1
+            }));
+        }
+    });
+    await page.route('https://cdn.jsdelivr.net/**/mermaid*', route => route.abort());
+    await page.goto('/courses.html?track=track-dsa-sd');
+    expect(bundles).toEqual([]);
+    await expect(page.locator('#track-dsa-sd')).toContainText('first edition (2017)');
+    await page.locator('[data-target="panel-sd-foundations"]').click();
+    const firstCard = page.locator('#system-design-foundations-grid .module-card').first();
+    await expect(firstCard).toHaveClass(/read/);
+    await firstCard.locator('.module-open').click();
+    const dialog = page.getByRole('dialog');
+    await expect(dialog.locator('.modal-title')).toHaveText('Reliable, Scalable, Maintainable Systems');
+    await expect(dialog.locator('.content-header')).toHaveCount(6);
+    await expect(dialog).toContainText('printed pp. 3-23');
+    await dialog.getByRole('button', { name: 'Expand All', exact: true }).click();
+    const guide = dialog.locator('.learning-guide');
+    await guide.getByText('Your turn: practise without copying', { exact: true }).click();
+    await expect(guide.locator('.guide-solution p')).toBeHidden();
+    await guide.getByText('Check the solution and reasoning', { exact: true }).click();
+    await expect(guide.locator('.guide-solution p')).toContainText('0.99^100');
+    for (const width of [320, 390, 1440]) {
+        await page.setViewportSize({ width, height: 960 });
+        expect(await dialog.evaluate(element => element.scrollWidth - element.clientWidth)).toBeLessThanOrEqual(1);
+    }
+    const audit = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze();
+    expect(audit.violations.map(item => ({ id: item.id, targets: item.nodes.map(node => node.target) }))).toEqual([]);
+    await page.keyboard.press('Escape');
+    await page.getByLabel('Find a module across all tracks').fill('Streams, Change Capture');
+    await expect(page.locator('.course-search-result')).toHaveCount(1);
+    await page.locator('.course-search-result').click();
+    await expect(dialog.locator('.modal-title')).toHaveText('Streams, Change Capture, and Event-Time State');
+    await expect(dialog.locator('.content-header')).toHaveCount(6);
+    await expect(dialog).toContainText('printed pp. 439-481');
+    await dialog.getByRole('button', { name: 'Mark as complete' }).click();
+    await page.keyboard.press('Escape');
+    await page.reload();
+    await expect(page.locator('#system-design-advanced-grid .module-card').nth(2)).toHaveClass(/read/);
+    expect(bundles).toHaveLength(1);
+    expect(bundles[0]).toMatch(/\/js\/system-design\.js$/);
+    expect(errors).toEqual([]);
+});
+
 test('student sequence opens Python and guided answers stay hidden until requested', async ({ page }) => {
     await page.goto('/courses.html');
+    await page.getByText('New here? See a suggested learning path', { exact: true }).click();
     await page.locator('.student-route').getByRole('link', { name: 'Write your first Python program.' }).click();
     await expect(page.locator('#track-programming-languages')).toBeVisible();
     await expect(page.locator('#panel-python-programming')).toBeVisible();

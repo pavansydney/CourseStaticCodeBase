@@ -28,6 +28,7 @@
     window.showTrack = showTrack;
 
     document.addEventListener('DOMContentLoaded', () => {
+        document.querySelector('.course-guidance').open = false;
         const params = new URLSearchParams(window.location.search);
         const hash = window.location.hash.slice(1);
         const requested = params.get('track') || (trackIds.includes(hash) ? hash : '');

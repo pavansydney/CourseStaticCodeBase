@@ -35,6 +35,13 @@ function setupTabs() {
                 panel.classList.toggle('active', active);
                 panel.hidden = !active;
             });
+            const barBounds = tabBar.getBoundingClientRect();
+            const selectedBounds = selected.getBoundingClientRect();
+            if (selectedBounds.left < barBounds.left) {
+                tabBar.scrollLeft -= barBounds.left - selectedBounds.left;
+            } else if (selectedBounds.right > barBounds.right) {
+                tabBar.scrollLeft += selectedBounds.right - barBounds.right;
+            }
         }
 
         tabs.forEach((tab, index) => {

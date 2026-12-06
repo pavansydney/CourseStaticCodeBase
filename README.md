@@ -68,6 +68,13 @@ decisions and are not implemented by these disclosures.
 * [Website styles](styles.css) shares design tokens across every page and both
   themes. It also supports reduced motion and small screens.
 
+Course browsing uses one compact, sticky course selector and module search.
+The beginner roadmap is optional and collapsed when JavaScript is enabled;
+it remains expanded for no-JavaScript readers. System Design source notes are
+available in a disclosure without crowding its module list. Course completion
+records appear after the modules in a disclosure, expanded when eligible or
+already issued. Certificate eligibility and saved progress are unchanged.
+
 Keep homepage module and certification counts aligned with the published tracks.
 Archived course data remains available in the content files but is not included
 in the published module count. Check provider documentation before changing
@@ -110,6 +117,83 @@ suite opens every module and checks guide rendering, lesson counts, answer
 disclosures, accessibility, and progress behaviour. These automated checks
 protect structure and known examples; they do not replace subject-matter review
 or validate every external API, vendor objective, or employment outcome.
+
+## System Design reference and sequence
+
+The System Design course uses Martin Kleppmann's *Designing Data-Intensive
+Applications*, O'Reilly, first edition (2017), as its primary reference.
+The [curriculum](js/system-design.js) contains 56 original lessons and eight
+worked practice guides. It does not distribute the supplied PDF, reproduce
+the book's artwork, or quote its text. Read the book alongside the course.
+References use printed pages, not PDF page indices.
+
+Modules 1-4 cover chapters 1-7: system properties, data models, storage,
+encoding, replication, partitioning, and transactions. Modules 5-8 cover
+chapters 8-12: partial failure, consistency, consensus, batch and stream
+processing, and integrated correctness. Chat, feed, short-link, and analytics
+cases are original exercises applying those principles, not book case studies
+or verified production designs. Reading estimates exclude practice.
+
+Keep citations alongside the relevant lessons and distinguish historical
+product details from current vendor claims. The book's principles are the
+reference; current product behavior needs separate verification.
+Existing module labels, collection keys, and grid IDs retain local progress.
+Old completion marks do not establish readiness for the redesigned content.
+DSA remains in its existing bundle and is unchanged by the curriculum redesign.
+
+## Daily AI briefing
+
+[AI Briefing](ai-briefing.html) is a separate headline digest, not AI-generated
+article summaries. [The collector](scripts/update-ai-briefing.cjs) reads seven
+public feeds/APIs: Hugging Face Daily Papers, arXiv cs.AI, OpenAI News, Hugging
+Face Blog, Simon Willison, NVIDIA Technical Blog, and Microsoft Research.
+The last three use AI-keyword headline filtering. The other requested sources
+are direct links in the source directory, not part of automated coverage.
+Only titles, dates, links, and provenance are published; article bodies,
+abstracts, images, and benchmark tables are not republished.
+
+```console
+npm run briefing:update
+node --test tests/ai-briefing.test.cjs
+```
+
+Collection uses sequential requests with a 20-second timeout and a 2 MB response
+limit. Entries need a publication date and a link on the source's permitted
+hosts. Future or malformed entries are rejected and counted. The last seven
+days are eligible, up to four recent headlines per source; paper IDs, URLs,
+and equal normalized titles are deduplicated. The first five are balanced
+reading highlights, not an editorial or model-quality ranking. Reading lenses
+are general guidance, not inferred conclusions about the articles.
+
+Generated files live in `data/ai-briefing`: a date-named edition, an archive
+index, and the latest collection status. Up to 30 daily editions are retained;
+a second run on the same UTC day replaces that day's edition. Partial failures
+are displayed. A total source failure updates status, exits unsuccessfully,
+and leaves previous editions intact. The page marks the latest edition stale
+after 36 hours and reports download or format errors with a retry action.
+Archive dates use UTC; collection times display in the reader's local time.
+
+[The daily workflow](.github/workflows/ai-briefing.yml) runs at 01:37 UTC,
+approximately 07:07 India time, and supports a manual run on the default branch.
+To activate unattended publication:
+
+1. Review and publish the implementation to the repository's default branch.
+2. Enable GitHub Actions and allow this workflow to write repository contents.
+   Branch protections may require a different publication process; do not
+   bypass them. The workflow stages only generated briefing data.
+3. Confirm the repository's Vercel Git integration deploys the workflow's
+   generated-data commits. Static hosting alone does not run scheduled jobs.
+4. Run **Daily AI briefing** manually in Actions and check both its logs and
+   the deployed edition date. Scheduled runs can be delayed; GitHub may disable
+   scheduled workflows in inactive public repositories.
+
+The workflow publishes failure status when possible and remains failed after
+a total collection failure. No model key, paid AI subscription, email signup,
+or browser-to-publisher scraping is required. Do not add HTML scraping or new
+sources without checking access terms, attribution, and rate limits. Feed
+availability is not blanket permission to republish publisher content.
+Model-comparison destinations remain links because rankings need their original
+methodology and up-to-date context.
 
 ## Mentorship submission contract
 

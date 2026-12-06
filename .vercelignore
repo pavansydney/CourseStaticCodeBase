@@ -10,3 +10,4 @@ playwright.config.cjs
 scripts
 apps-script
 README.md
+.github

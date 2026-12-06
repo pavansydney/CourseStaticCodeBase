@@ -7,7 +7,7 @@ const { spawnSync } = require('node:child_process');
 
 const root = path.resolve(__dirname, '..');
 const read = filename => fs.readFileSync(path.join(root, filename), 'utf8');
-const bundles = ['ml-content', 'ai-courses', 'dsa-system-design', 'os-networking', 'programming-languages', 'certification-content'];
+const bundles = ['ml-content', 'ai-courses', 'dsa-system-design', 'system-design', 'os-networking', 'programming-languages', 'certification-content'];
 const courses = JSON.parse(vm.runInNewContext(
     'const courseData = {};\n' + bundles.map(name => read(path.join('js', name + '.js'))).join('\n') + '\nJSON.stringify(courseData)',
     {}, { timeout: 10000 }
@@ -90,6 +90,33 @@ test('beginner ML examples explain updates, leakage and the limits of toy evalua
     assert.match(courses.mlModels[3].learningGuide.practice.solution, /undefined/);
     assert.match(courses.realWorldML[2].learningGuide.practice.solution, /undefined/);
     assert.doesNotMatch(read(path.join('js', 'ml-content.js')), /# 7\. Ready for deployment!|Confidence: 95%/);
+});
+
+test('system design covers the DDIA progression with cited lessons and worked failure histories', () => {
+    const modules = [...courses.systemDesignFoundations, ...courses.systemDesignAdvanced];
+    assert.equal(courses.systemDesignFoundations.length, 4);
+    assert.equal(courses.systemDesignAdvanced.length, 4);
+    assert.equal(modules.reduce((count, module) => count + module.detailedContent.length, 0), 56);
+    const chapters = new Set();
+    for (const [index, module] of modules.entries()) {
+        // These labels participate in existing browser progress keys.
+        assert.equal(module.number, 'System Design · Module ' + (index + 1));
+        assert.equal(module.lessons, module.detailedContent.length + ' lessons');
+        for (const lesson of module.detailedContent) {
+            assert.match(lesson.content, /Learning Objective:/, lesson.title);
+            assert.match(lesson.content, /Worked Example:/, lesson.title);
+            assert.match(lesson.content, /Practice:/, lesson.title);
+            assert.match(lesson.content, /Source: DDIA, first edition, chapter \d+, printed pp\. \d+-\d+/, lesson.title);
+            for (const match of lesson.content.matchAll(/(?:first edition, |; )chapter (\d+), printed/g)) chapters.add(Number(match[1]));
+        }
+    }
+    assert.deepEqual([...chapters].sort((a, b) => a - b), Array.from({ length: 12 }, (_, i) => i + 1));
+    assert.match(modules[2].learningGuide.practice.solution, /intersection is a set property, not a full consistency proof/);
+    assert.match(modules[3].learningGuide.workedExample.expected, /violates the invariant under snapshot isolation/);
+    assert.match(modules[4].learningGuide.practice.solution, /Fence token 7 at the resource after token 8/);
+    assert.match(modules[6].learningGuide.practice.solution, /outbox.*may still retry/);
+    assert.match(modules[7].learningGuide.practice.cases[2].expected, /do not resurrect/);
+    assert.match(read('courses.html'), /first edition \(2017\).*printed-page references/);
 });
 
 test('the renderer preserves uppercase options and escapes practice content', () => {

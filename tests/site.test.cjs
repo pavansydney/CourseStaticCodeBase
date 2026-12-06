@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const root = path.resolve(__dirname, '..');
-const pages = ['index.html', 'courses.html', 'certifications.html', 'find-your-path.html', 'prerequisites.html', 'hiring-procedures.html', 'mentorship.html', 'about.html'];
+const pages = ['index.html', 'courses.html', 'certifications.html', 'find-your-path.html', 'prerequisites.html', 'hiring-procedures.html', 'mentorship.html', 'about.html', 'ai-briefing.html'];
 const read = filename => fs.readFileSync(path.join(root, filename), 'utf8');
 const contents = Object.fromEntries(pages.map(page => [page, read(page)]));
 const metadata = (html, name) => {
@@ -91,7 +91,7 @@ function loadContent(files) {
 }
 
 test('all course collections retain valid, complete modules and code examples', () => {
-    const courses = loadContent(['ml-content.js', 'ai-courses.js', 'dsa-system-design.js', 'os-networking.js', 'programming-languages.js']);
+    const courses = loadContent(['ml-content.js', 'ai-courses.js', 'dsa-system-design.js', 'system-design.js', 'os-networking.js', 'programming-languages.js']);
     const certifications = loadContent(['certification-content.js']);
     const count = data => Object.values(data).reduce((sum, modules) => sum + modules.length, 0);
     assert.equal(count(courses), 77);

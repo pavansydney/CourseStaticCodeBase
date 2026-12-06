@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node preview.cjs",
     "content:catalog": "node scripts\\generate-course-catalog.cjs",
+    "briefing:update": "node scripts/update-ai-briefing.cjs",
     "test": "node --test",
     "test:browser": "playwright test"
   },
@@ -14,6 +15,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.10.2",
-    "@playwright/test": "1.56.1"
+    "@playwright/test": "1.56.1",
+    "fast-xml-parser": "5.12.1"
   }
 }

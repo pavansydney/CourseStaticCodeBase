@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
 
-const pages = ['index.html', 'courses.html', 'certifications.html', 'find-your-path.html', 'prerequisites.html', 'hiring-procedures.html', 'mentorship.html', 'about.html'];
+const pages = ['index.html', 'courses.html', 'certifications.html', 'find-your-path.html', 'prerequisites.html', 'hiring-procedures.html', 'mentorship.html', 'about.html', 'ai-briefing.html'];
 
 for (const filename of pages) {
     test(filename + ' is responsive, accessible, and error-free in both themes', async ({ page }, testInfo) => {
@@ -35,7 +35,10 @@ for (const filename of pages) {
         for (const theme of ['light', 'dark']) {
             if (theme === 'dark') await page.getByRole('button', { name: 'Switch to dark theme' }).click();
             await expect(page.locator('html')).toHaveAttribute('data-theme', theme);
-            await page.evaluate(() => Promise.all(document.getAnimations().map(animation => animation.finished)));
+            // Closed disclosures can retain transitions with unsettled finished promises.
+            await page.evaluate(() => Promise.all(document.getAnimations()
+                .filter(animation => animation.effect?.target?.checkVisibility())
+                .map(animation => animation.finished)));
             const audit = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze();
             const violations = audit.violations.map(item => ({ id: item.id, impact: item.impact, targets: item.nodes.map(node => node.target) }));
             if (violations.length) await testInfo.attach(filename + '-' + theme + '-accessibility', { body: JSON.stringify(violations, null, 2), contentType: 'application/json' });
