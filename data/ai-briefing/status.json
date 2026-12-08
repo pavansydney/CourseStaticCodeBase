@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-07T10:30:26.806Z",
+  "attemptedAt": "2026-12-08T12:21:38.166Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
       "status": "ok",
-      "recentItems": 36,
+      "recentItems": 44,
       "rejected": 0
     },
     {
@@ -33,7 +33,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "recentItems": 11,
+      "recentItems": 9,
       "rejected": 0
     },
     {
@@ -41,7 +41,7 @@
       "name": "Simon Willison's Blog",
       "url": "https://simonwillison.net/",
       "status": "ok",
-      "recentItems": 3,
+      "recentItems": 5,
       "rejected": 0
     },
     {
@@ -49,7 +49,7 @@
       "name": "NVIDIA Technical Blog",
       "url": "https://developer.nvidia.com/blog/",
       "status": "ok",
-      "recentItems": 9,
+      "recentItems": 8,
       "rejected": 0
     },
     {
@@ -57,7 +57,7 @@
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/blog/",
       "status": "ok",
-      "recentItems": 1,
+      "recentItems": 0,
       "rejected": 0
     }
   ]

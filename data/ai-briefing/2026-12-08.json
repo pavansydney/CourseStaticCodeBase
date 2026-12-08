@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T12:21:38.166Z",
+  "coverage": "complete",
+  "windowDays": 7,
+  "items": [
+    {
+      "id": "arxiv:2612.10884",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "url": "https://huggingface.co/papers/2612.10884",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.11716",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "publishedAt": "2026-12-07T18:59:56.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/ssh-post-quantum",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm/",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "publishedAt": "2026-12-04T17:49:23.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.11037",
+      "title": "PaperAvocado: Text-to-SVG Generation for Academic Illustrations",
+      "url": "https://huggingface.co/papers/2612.11037",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.11717",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "publishedAt": "2026-12-07T18:59:56.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "publishedAt": "2026-12-07T07:03:41.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+      "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.10398",
+      "title": "VSurf: Feed-forward Visual Surface Learning with Structured Scene States",
+      "url": "https://huggingface.co/papers/2612.10398",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.11711",
+      "title": "Action Decision Models for Computer Use",
+      "url": "https://arxiv.org/abs/2612.11711v1",
+      "publishedAt": "2026-12-07T18:59:22.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "publishedAt": "2026-12-04T15:30:06.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+      "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.11071",
+      "title": "LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction",
+      "url": "https://huggingface.co/papers/2612.11071",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.11710",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "https://arxiv.org/abs/2612.11710v1",
+      "publishedAt": "2026-12-07T18:59:22.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/intuit",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+      "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+      "publishedAt": "2026-12-03T17:56:44.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "status": "ok",
+      "recentItems": 44,
+      "rejected": 0
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "ok",
+      "recentItems": 25,
+      "rejected": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "recentItems": 14,
+      "rejected": 0
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "recentItems": 9,
+      "rejected": 0
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/",
+      "status": "ok",
+      "recentItems": 5,
+      "rejected": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "ok",
+      "recentItems": 8,
+      "rejected": 0
+    },
+    {
+      "id": "ms-research",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "ok",
+      "recentItems": 0,
+      "rejected": 0
+    }
+  ]
+}
