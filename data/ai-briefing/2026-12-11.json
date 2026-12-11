@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T17:07:21.440Z",
+  "coverage": "complete",
+  "windowDays": 7,
+  "items": [
+    {
+      "id": "arxiv:2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.17347",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "publishedAt": "2026-12-10T18:59:59.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/investing-in-san-francisco-housing",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/training-swarms-part-2",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "publishedAt": "2026-12-10T07:35:15.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "publishedAt": "2026-12-08T18:23:01.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "ms-research",
+          "name": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.15931",
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "url": "https://huggingface.co/papers/2612.15931",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "publishedAt": "2026-12-10T18:59:33.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/hf-s3ream",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "publishedAt": "2026-12-08T15:33:42.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.16508",
+      "title": "Flow Model Post-Training as Representation Distribution Matching",
+      "url": "https://huggingface.co/papers/2612.16508",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.17333",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "publishedAt": "2026-12-10T18:59:30.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/policies/au-privacy-information",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm/",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+      "publishedAt": "2026-12-04T17:49:23.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.16694",
+      "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+      "url": "https://huggingface.co/papers/2612.16694",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.17326",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "url": "https://arxiv.org/abs/2612.17326v1",
+      "publishedAt": "2026-12-10T18:58:48.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "publishedAt": "2026-12-10T15:05:52.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "publishedAt": "2026-12-07T07:03:41.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "status": "ok",
+      "recentItems": 44,
+      "rejected": 0
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "ok",
+      "recentItems": 25,
+      "rejected": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "recentItems": 11,
+      "rejected": 0
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "recentItems": 13,
+      "rejected": 0
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/",
+      "status": "ok",
+      "recentItems": 7,
+      "rejected": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "ok",
+      "recentItems": 3,
+      "rejected": 0
+    },
+    {
+      "id": "ms-research",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "ok",
+      "recentItems": 1,
+      "rejected": 0
+    }
+  ]
+}

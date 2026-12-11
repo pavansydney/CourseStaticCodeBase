@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-10T15:58:07.784Z",
+  "attemptedAt": "2026-12-11T17:07:21.440Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -33,7 +33,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "recentItems": 11,
+      "recentItems": 13,
       "rejected": 0
     },
     {
@@ -49,7 +49,7 @@
       "name": "NVIDIA Technical Blog",
       "url": "https://developer.nvidia.com/blog/",
       "status": "ok",
-      "recentItems": 6,
+      "recentItems": 3,
       "rejected": 0
     },
     {
@@ -57,7 +57,7 @@
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/blog/",
       "status": "ok",
-      "recentItems": 0,
+      "recentItems": 1,
       "rejected": 0
     }
   ]
