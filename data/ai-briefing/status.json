@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-12T16:04:35.369Z",
+  "attemptedAt": "2026-12-13T15:00:12.549Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
       "status": "ok",
-      "recentItems": 43,
+      "recentItems": 42,
       "rejected": 0
     },
     {
@@ -41,7 +41,7 @@
       "name": "Simon Willison's Blog",
       "url": "https://simonwillison.net/",
       "status": "ok",
-      "recentItems": 8,
+      "recentItems": 6,
       "rejected": 0
     },
     {
