@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-14T16:21:15.312Z",
+  "attemptedAt": "2026-12-15T20:53:48.272Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
       "status": "ok",
-      "recentItems": 41,
+      "recentItems": 44,
       "rejected": 0
     },
     {
@@ -25,7 +25,7 @@
       "name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "recentItems": 12,
+      "recentItems": 20,
       "rejected": 0
     },
     {
@@ -33,7 +33,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "recentItems": 12,
+      "recentItems": 14,
       "rejected": 0
     },
     {
@@ -41,7 +41,7 @@
       "name": "Simon Willison's Blog",
       "url": "https://simonwillison.net/",
       "status": "ok",
-      "recentItems": 5,
+      "recentItems": 4,
       "rejected": 0
     },
     {
@@ -49,7 +49,7 @@
       "name": "NVIDIA Technical Blog",
       "url": "https://developer.nvidia.com/blog/",
       "status": "ok",
-      "recentItems": 3,
+      "recentItems": 5,
       "rejected": 0
     },
     {
@@ -57,7 +57,7 @@
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/blog/",
       "status": "ok",
-      "recentItems": 1,
+      "recentItems": 2,
       "rejected": 0
     }
   ]
