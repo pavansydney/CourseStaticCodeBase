@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "editions": [
     {
+      "date": "2026-12-16",
+      "generatedAt": "2026-12-16T12:52:22.165Z",
+      "count": 26
+    },
+    {
       "date": "2026-12-15",
       "generatedAt": "2026-12-15T20:53:48.272Z",
       "count": 26
