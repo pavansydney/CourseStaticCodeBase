@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:45:01.492Z",
+  "coverage": "complete",
+  "windowDays": 7,
+  "items": [
+    {
+      "id": "arxiv:2612.26249",
+      "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
+      "url": "https://huggingface.co/papers/2612.26249",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.27231",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "publishedAt": "2026-12-16T18:59:56.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "ms-research",
+          "name": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.27229",
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "url": "https://huggingface.co/papers/2612.27229",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.27227",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "url": "https://arxiv.org/abs/2612.27227v1",
+      "publishedAt": "2026-12-16T18:59:34.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "publishedAt": "2026-12-15T22:58:14.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
+      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "publishedAt": "2026-12-11T02:00:19.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "ms-research",
+          "name": "Microsoft Research",
+          "url": "https://www.microsoft.com/en-us/research/blog/"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.26213",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "url": "https://huggingface.co/papers/2612.26213",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.27226",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "publishedAt": "2026-12-16T18:59:31.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.25958",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.27214",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "url": "https://arxiv.org/abs/2612.27214v1",
+      "publishedAt": "2026-12-16T18:58:06.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/the-judgement-bubble",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "status": "ok",
+      "recentItems": 40,
+      "rejected": 0
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "ok",
+      "recentItems": 25,
+      "rejected": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "recentItems": 19,
+      "rejected": 0
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "recentItems": 11,
+      "rejected": 0
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/",
+      "status": "ok",
+      "recentItems": 5,
+      "rejected": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "ok",
+      "recentItems": 6,
+      "rejected": 0
+    },
+    {
+      "id": "ms-research",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "ok",
+      "recentItems": 2,
+      "rejected": 0
+    }
+  ]
+}
