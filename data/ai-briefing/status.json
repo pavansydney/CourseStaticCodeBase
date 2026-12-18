@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-17T07:45:01.492Z",
+  "attemptedAt": "2026-12-18T07:10:29.008Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -25,7 +25,7 @@
       "name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "recentItems": 19,
+      "recentItems": 16,
       "rejected": 0
     },
     {
@@ -49,7 +49,7 @@
       "name": "NVIDIA Technical Blog",
       "url": "https://developer.nvidia.com/blog/",
       "status": "ok",
-      "recentItems": 6,
+      "recentItems": 9,
       "rejected": 0
     },
     {
@@ -57,7 +57,7 @@
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/blog/",
       "status": "ok",
-      "recentItems": 2,
+      "recentItems": 1,
       "rejected": 0
     }
   ]
