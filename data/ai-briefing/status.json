@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-20T07:03:58.508Z",
+  "attemptedAt": "2026-12-21T07:52:09.295Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
       "status": "ok",
-      "recentItems": 47,
+      "recentItems": 41,
       "rejected": 0
     },
     {
@@ -25,7 +25,7 @@
       "name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "recentItems": 22,
+      "recentItems": 19,
       "rejected": 0
     },
     {
@@ -41,7 +41,7 @@
       "name": "Simon Willison's Blog",
       "url": "https://simonwillison.net/",
       "status": "ok",
-      "recentItems": 5,
+      "recentItems": 4,
       "rejected": 0
     },
     {
