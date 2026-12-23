@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T07:49:09.742Z",
+  "coverage": "complete",
+  "windowDays": 7,
+  "items": [
+    {
+      "id": "arxiv:2612.37754",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "url": "https://huggingface.co/papers/2612.37754",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.37735",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "url": "https://arxiv.org/abs/2612.37735v1",
+      "publishedAt": "2026-12-22T18:57:35.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.37737",
+      "title": "VOVR: Effective Vision-Only Video Restoration",
+      "url": "https://huggingface.co/papers/2612.37737",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.37731",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731v1",
+      "publishedAt": "2026-12-22T18:56:53.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "simon",
+          "name": "Simon Willison's Blog",
+          "url": "https://simonwillison.net/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.36757",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "url": "https://huggingface.co/papers/2612.36757",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.37726",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "url": "https://arxiv.org/abs/2612.37726v1",
+      "publishedAt": "2026-12-22T18:55:53.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "arxiv:2612.37373",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "url": "https://huggingface.co/papers/2612.37373",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "hf-papers",
+          "name": "Hugging Face Daily Papers",
+          "url": "https://huggingface.co/papers"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "arxiv:2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://arxiv.org/abs/2612.37697v1",
+      "publishedAt": "2026-12-22T18:44:22.000Z",
+      "category": "research",
+      "sources": [
+        {
+          "id": "arxiv",
+          "name": "arXiv Artificial Intelligence",
+          "url": "https://arxiv.org/list/cs.AI/recent"
+        }
+      ],
+      "readingLens": "Check the evaluation setup, baselines, and limitations before treating a research result as established."
+    },
+    {
+      "id": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "category": "releases",
+      "sources": [
+        {
+          "id": "openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/"
+        }
+      ],
+      "readingLens": "Check availability, pricing, and the original announcement. Publisher claims are not independent evaluations."
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "hf-blog",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    },
+    {
+      "id": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "developer",
+      "sources": [
+        {
+          "id": "nvidia",
+          "name": "NVIDIA Technical Blog",
+          "url": "https://developer.nvidia.com/blog/"
+        }
+      ],
+      "readingLens": "Look for reproducible examples, version requirements, and practical trade-offs in the original post."
+    }
+  ],
+  "sources": [
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "status": "ok",
+      "recentItems": 46,
+      "rejected": 0
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Artificial Intelligence",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "status": "ok",
+      "recentItems": 25,
+      "rejected": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "recentItems": 17,
+      "rejected": 0
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "recentItems": 8,
+      "rejected": 0
+    },
+    {
+      "id": "simon",
+      "name": "Simon Willison's Blog",
+      "url": "https://simonwillison.net/",
+      "status": "ok",
+      "recentItems": 2,
+      "rejected": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/",
+      "status": "ok",
+      "recentItems": 5,
+      "rejected": 0
+    },
+    {
+      "id": "ms-research",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "status": "ok",
+      "recentItems": 0,
+      "rejected": 0
+    }
+  ]
+}
