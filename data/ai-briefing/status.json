@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "attemptedAt": "2026-12-23T07:49:09.742Z",
+  "attemptedAt": "2026-12-24T07:51:17.110Z",
   "successfulSources": 7,
   "totalSources": 7,
   "sources": [
@@ -25,7 +25,7 @@
       "name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "recentItems": 17,
+      "recentItems": 18,
       "rejected": 0
     },
     {
@@ -33,7 +33,7 @@
       "name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "recentItems": 8,
+      "recentItems": 5,
       "rejected": 0
     },
     {
@@ -49,7 +49,7 @@
       "name": "NVIDIA Technical Blog",
       "url": "https://developer.nvidia.com/blog/",
       "status": "ok",
-      "recentItems": 5,
+      "recentItems": 4,
       "rejected": 0
     },
     {
